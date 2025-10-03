@@ -11,6 +11,7 @@ namespace MusicStreamingProject
 {
     public partial class MainWindow
     {
+        /*
         private void SliderVolume_PreviewMouseLeftButtonDown(object sender, MouseEventArgs e)
         {
             double volumeVal = e.MouseDevice.GetPosition(SliderVolume).X / SliderVolume.ActualWidth;
@@ -43,5 +44,6 @@ namespace MusicStreamingProject
             SetSlider();
             isDragging = false;
         }
+        */
     }
 }

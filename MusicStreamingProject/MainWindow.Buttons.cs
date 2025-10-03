@@ -10,6 +10,7 @@ namespace MusicStreamingProject
 {
     public partial class MainWindow
     {
+        /*
         private void BtnPlayPause_Click(object sender, RoutedEventArgs e)
         {
             musicPlayer.PlayPause();
@@ -59,5 +60,6 @@ namespace MusicStreamingProject
         {
             
         }
+        */
     }
 }

@@ -27,14 +27,14 @@ namespace MusicStreamingProject
         public MainWindow()
         {
             InitializeComponent();
-
+            /*
             songs = new List<Song>();
             LoadSongsFromDatabase();
             musicPlayer = new MusicPlayer(songs);
-
+            
             ListBoxSongs.ItemsSource = songs;
             ListBoxSongs.SelectedItem = musicPlayer.currentSong;
-
+            
             DispatcherTimer playTimer = new DispatcherTimer();
             playTimer.Interval = TimeSpan.FromMilliseconds(200);
             playTimer.Tick += (s, e) => {
@@ -46,9 +46,10 @@ namespace MusicStreamingProject
                 }
             };
             playTimer.Start();
+            */
         }
 
-
+        /*
         private void LoadSongsFromDatabase()
         {
             string connectionString = "Server=localhost\\SQLEXPRESS;Database=MusicStreamingProject;Trusted_Connection=True; TrustServerCertificate=True;";
@@ -130,8 +131,9 @@ namespace MusicStreamingProject
                 ChangeReplayIcon();
             }
             
-            musicPlayer.PlayByClick(ListBoxSongs.SelectedIndex);
+            //musicPlayer.PlayByClick(ListBoxSongs.SelectedIndex);
             ChangePlayPauseIcon();
         }
+        */
     }
 }
